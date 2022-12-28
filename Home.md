@@ -4,7 +4,7 @@ This app consist of two components, a parent and and its child component. The Ch
 
 Both components are class components. 
 
-The app renders a dropdown menu for changing the name and the chosen name is displays on the screen. 
+The app renders a dropdown menu for changing the name and the chosen name displays on the screen. 
 
 
 
