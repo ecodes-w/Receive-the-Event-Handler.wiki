@@ -4,7 +4,7 @@ This app consist of two components, a parent and and its child component. The Ch
 
 Both components are class components. 
 
-The app renders a <Select> element which represents a control that provides a menu of options. When the user selects an option that option description is displayed on the screen. 
+The app renders a dropdown menu for changing the name and the name selected displays on the screen. 
 
 
 
