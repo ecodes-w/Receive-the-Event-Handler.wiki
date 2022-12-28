@@ -9,4 +9,7 @@ The app renders a <Select> element which represents a control that provides a me
 
 
 
-![App](https://user-images.githubusercontent.com/121530929/209759547-61c24e58-b9b5-428a-9fb5-746d0263503a.png)
+
+
+https://user-images.githubusercontent.com/121530929/209759797-8aabbcc4-6e76-483b-9992-b278ed36c99c.mp4
+
